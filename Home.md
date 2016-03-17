@@ -49,3 +49,5 @@ Tell our code where to find the HDF5 installation:
 Note: it can happen that the code yells later, when compiled sucessfully, that shared libraries cannot be found. In this case, append the HDF5 directory to `$LD_LIBRARY_PATH`
 
     export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HDF_ROOT/lib
+
+## Step3: conserve changes for environment variables
