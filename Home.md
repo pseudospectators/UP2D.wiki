@@ -31,8 +31,10 @@ that's it already!
 
 ## Step2: install HDF5
 
-HDF5 is the library we use for input and ouptut of flow field data.
-Download it hdf5-1.8.14.tar.gz from somwhere and extract it. Please note: if you install FLUSI https://github.com/pseudospectators/FLUSI as well, it is wise to keep the HDF5 for UP2D and FLUSI separate by using different folders
+HDF5 is the library we use for input and ouptut of flow field data. You have two options to install it: the first one is the easy installation with your linux distribution. For example on an Ubuntu system, you can `sudo apt-get install hdf5..... hdf5....devel` where you need to look for the correct name of the packet to be installed. Usually, you then do not have to set neither `HDF_ROOT`  nor `LD_LIBRARY_PATH` in your shell.
+
+If you do not have HDF5 in this system, or you have no root access (on clusters, e.g.), and you do not want to bother the admins, simply install it yourself locally. It is not very hard. 
+Download it hdf5-1.8.14.tar.gz from somewhere and extract it. Please note: if you install FLUSI https://github.com/pseudospectators/FLUSI as well, it is wise to keep the HDF5 for UP2D and FLUSI separate by using different folders
 
     cd YOUR_HDF5_DIRECTORY
     ./configure --prefix=$PWD --enable-fortran 
