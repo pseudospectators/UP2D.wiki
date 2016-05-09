@@ -50,4 +50,5 @@ Note: it can happen that the code yells later, when compiled sucessfully, that s
 
     export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HDF_ROOT/lib
 
-## Step3: conserve changes for environment variables
+## Step3: compile up2d
+if you did the above two steps and set the environment variables, you can download up2d and compile it using `make`
